@@ -31,7 +31,7 @@ This repository documents my journey of learning Digital VLSI Design, RTL Design
 | Project | Status | Description |
 |---|---|---|
 | AND Gate | Completed | Verilog implementation and simulation |
-| OR Gate | Planned | Logic gate implementation |
+| OR Gate | Completed | Logic gate implementation |
 | NOT Gate | Planned | Logic gate implementation |
 | XOR Gate | Planned | Logic gate implementation |
 | Half Adder | Planned | 1-bit binary addition |
