@@ -12,7 +12,7 @@ The purpose of this portfolio is to demonstrate my practical learning, problem-s
 
 | Task | Title | Status |
 |---|---|---|
-| Task 1 | Specify Logic | In Progress |
+| Task 1 | Specify Logic | completed|
 | Task 2 | Write Verilog | Locked |
 | Task 3 | Simulate Testbench | Locked |
 | Task 4 | Document Timing and Results | Locked |
