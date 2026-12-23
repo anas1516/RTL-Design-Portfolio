@@ -1,96 +1,98 @@
-# SWYNEX Technologies Internship — Task 01
+# SWYNEX Technologies – RTL Design Internship Portfolio
 
-## Specify Logic: Simulated Digital Controller
+## Overview
 
-### Project Overview
-This project implements a simulated digital controller using Verilog HDL. The logic is derived from the supplied synthetic practice dataset and verified through simulation and automated test cases.
+This repository documents my learning and project work during the SWYNEX Technologies RTL Design Internship task series.
 
-### Objective
-- Derive and document the Boolean logic.
-- Implement the logic in Verilog HDL.
-- Generate a complete truth table.
-- Verify all 16 binary input combinations.
-- Document reset and clock assumptions.
-- Validate normal, missing-input, and invalid-input cases.
+The tasks focus on understanding digital logic, writing Verilog RTL, simulating hardware behavior, and documenting timing and verification results.
 
-### Logic Equation
-\[
-Y = \overline{R} \cdot E \cdot A \cdot B
-\]
+The purpose of this portfolio is to demonstrate my practical learning, problem-solving approach, RTL coding skills, and verification workflow.
 
-Where:
-- R = Reset
-- E = Enable
-- A = Input A
-- B = Input B
-- Y = Output
+## Internship Task Progress
 
-### Design Assumptions
-- Reset is active HIGH.
-- When reset is HIGH, output is forced LOW.
-- The controller is combinational.
-- No clock or sequential state is specified in the dataset.
-- Missing and invalid CSV inputs are handled by a separate Python validation script.
+| Task | Title | Status |
+|---|---|---|
+| Task 1 | Specify Logic | In Progress |
+| Task 2 | Write Verilog | Locked |
+| Task 3 | Simulate Testbench | Locked |
+| Task 4 | Document Timing and Results | Locked |
 
-### Tools Used
+Tasks are completed sequentially according to the internship platform's approval process.
+
+## Tools and Technologies
+
 - Verilog HDL
 - Icarus Verilog
 - GTKWave
 - Python
 - Visual Studio Code
+- Git and GitHub
 
-### Project Structure
-- `rtl/` — Verilog design
-- `testbench/` — Simulation testbench
-- `data/` — Supplied practice data and truth table
-- `scripts/` — Python verification scripts
-- `reports/` — Validation results
-- `evidence/` — Screenshots and simulation evidence
+## Project Workflow
 
-### Verification
-The Verilog testbench exercises all 16 possible binary input combinations.
+1. Understand the problem statement and requirements.
+2. Identify inputs, outputs, and expected behavior.
+3. Record assumptions and develop the logic specification.
+4. Implement the design using Verilog HDL.
+5. Create and run a testbench.
+6. Verify the results using simulation.
+7. Analyze waveforms and document timing behavior.
+8. Maintain project files, reports, and evidence in GitHub.
 
-Expected result:
-- 16 PASS
-- 0 FAIL
+## Repository Structure
 
-The supplied practice dataset is separately checked against the inferred Boolean rule.
+Each task is organized in its own folder.
 
-### Limitations
-- This is a simulated educational project.
-- The logic rule is inferred from synthetic practice data.
-- No timing constraints or clocked behavior are specified.
-- Missing and invalid input policies are checked in Python, not implemented as hardware logic.
-- The simulation does not establish physical hardware performance.
-
-### Reproducibility
-
-Compile:
-
-```bash
-iverilog -o controller_sim rtl/digital_controller.v testbench/digital_controller_tb.v
+```text
+RTL-Design-Portfolio/
+│
+├── README.md
+│
+├── SWYNEX-Specify-Logic/
+│
+├── SWYNEX-Write-Verilog/
+│
+├── SWYNEX-Simulate-Testbench/
+│
+└── SWYNEX-Document-Timing-Results/
 ```
 
-Run:
+Each task folder contains its relevant source files, testbenches, input data, scripts, reports, and verification evidence as applicable.
 
-```bash
-vvp controller_sim
-```
+## Verification and Documentation
 
-Generate the truth table:
+Verification is performed using simulation and supporting validation scripts where applicable.
 
-```bash
-python scripts/generate_truth_table.py
-```
+Documentation includes:
+- Design assumptions
+- Input and output definitions
+- Expected and observed results
+- Test cases
+- Simulation evidence
+- Known limitations
+- Steps to reproduce the results
 
-Validate the dataset:
+## Learning Objectives
 
-```bash
-python scripts/validate_dataset.py
-```
+Through these tasks, I aim to develop practical skills in:
 
-### Project Status
-RTL implementation and simulation completed. Final submission evidence and review pending.
+- Digital logic specification
+- RTL design using Verilog
+- Testbench development
+- Functional verification
+- Simulation and waveform analysis
+- Technical documentation
+- Git and GitHub project management
 
-### Disclaimer
-This project is a fictional practice assignment and does not represent a real client engagement or production controller.
+## Disclaimer
+
+This repository contains internship learning exercises and practice project work. The contents are intended for educational and portfolio purposes and do not represent production-ready hardware designs or confidential client work.
+
+## Author
+
+**Anas Khan**
+
+B.Tech – Electronics and Communication Engineering (VLSI)
+
+GitHub: [anas1516](https://github.com/anas1516)
+
