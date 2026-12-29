@@ -1,0 +1,112 @@
+$date
+	Mon Dec 28 15:09:08 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module ripple_carry_adder_4bit_tb $end
+$var wire 4 ! sum [3:0] $end
+$var wire 1 " Cout $end
+$var reg 4 # A [3:0] $end
+$var reg 4 $ B [3:0] $end
+$var reg 1 % Cin $end
+$scope module uut $end
+$var wire 4 & A [3:0] $end
+$var wire 4 ' B [3:0] $end
+$var wire 1 % Cin $end
+$var wire 4 ( sum [3:0] $end
+$var wire 1 " Cout $end
+$var wire 1 ) C3 $end
+$var wire 1 * C2 $end
+$var wire 1 + C1 $end
+$scope module FA0 $end
+$var wire 1 , A $end
+$var wire 1 - B $end
+$var wire 1 % Cin $end
+$var wire 1 + Cout $end
+$var wire 1 . sum $end
+$upscope $end
+$scope module FA1 $end
+$var wire 1 / A $end
+$var wire 1 0 B $end
+$var wire 1 + Cin $end
+$var wire 1 * Cout $end
+$var wire 1 1 sum $end
+$upscope $end
+$scope module FA2 $end
+$var wire 1 2 A $end
+$var wire 1 3 B $end
+$var wire 1 * Cin $end
+$var wire 1 ) Cout $end
+$var wire 1 4 sum $end
+$upscope $end
+$scope module FA3 $end
+$var wire 1 5 A $end
+$var wire 1 6 B $end
+$var wire 1 ) Cin $end
+$var wire 1 " Cout $end
+$var wire 1 7 sum $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+17
+06
+05
+04
+03
+12
+01
+10
+0/
+0.
+1-
+1,
+1+
+1*
+1)
+b1000 (
+b11 '
+b101 &
+0%
+b11 $
+b101 #
+0"
+b1000 !
+$end
+#10
+b0 !
+b0 (
+07
+1"
+00
+1/
+15
+b1 $
+b1 '
+b1111 #
+b1111 &
+#20
+1"
+07
+1)
+b0 !
+b0 (
+0.
+13
+0,
+02
+1%
+b101 $
+b101 '
+b1010 #
+b1010 &
+#30
