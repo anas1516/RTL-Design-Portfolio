@@ -1,66 +1,103 @@
-# RTL Design Portfolio
+# Anas Khan | RTL Design Portfolio
 
-**Anas Khan | B.Tech ECE (VLSI) Student**
+**B.Tech ECE (VLSI) Student | Aspiring RTL Design Engineer**
 
 Welcome to my RTL Design Portfolio!
 
-This repository documents my hands-on journey in Digital VLSI Design, RTL Design, and Verilog HDL. I use practical projects and simulations to understand how digital circuits are designed and verified.
+This repository documents my journey in Digital Electronics, RTL Design, and Verilog HDL through hands-on projects, simulation, and functional verification.
 
-## About Me
-
-- B.Tech student in Electronics and Communication Engineering (VLSI)
-- Interested in Digital Design, RTL Design, and Chip Design
-- Currently building practical skills in Verilog HDL and digital circuit design
+My goal is to build a strong foundation in digital design and progress toward advanced RTL and chip design.
 
 ## Skills & Tools
 
-**Currently Learning**
-- Digital Electronics
+### Technical Skills
+- Digital Logic Design
+- Combinational Circuits
+- Binary Arithmetic
 - Verilog HDL
-- Combinational Logic Design
-- RTL Design and Verification Basics
+- RTL Design
+- Testbench Development
+- Functional Simulation
+- Waveform Analysis
 
-**Tools**
-- Icarus Verilog — compilation and simulation
-- Notepad — Verilog code editing
-- Git and GitHub — version control and project documentation
+### Tools
+- Icarus Verilog
+- GTKWave
+- Visual Studio Code
+- Git & GitHub
 
-## Projects
+## Completed Projects
 
-| Project | Status | Description |
-|---|---|---|
-| [AND Gate](Combinational-Circuits/AND-Gate/) | Completed | Verilog implementation and testbench simulation |
-| [OR Gate](Combinational-Circuits/OR-Gate/) | Completed | Verilog implementation and testbench simulation |
-| NOT Gate | Planned | Logic gate implementation |
-| XOR Gate | Planned | Logic gate implementation |
-| Half Adder | Planned | 1-bit binary addition |
-| Full Adder | Planned | Binary addition with carry |
+### 1. Logic Gates
+- AND Gate
+- OR Gate
+- NOT Gate
+- XOR Gate
 
-## Learning Goals
+### 2. Arithmetic Circuits
+- Half Adder
+- Full Adder
+- 4-bit Ripple Carry Adder
+- 2-bit Carry Lookahead Adder (CLA)
 
-- Design combinational and sequential circuits using Verilog
-- Develop testbenches and verify RTL designs
-- Learn SystemVerilog fundamentals
-- Build practical projects such as a 4-bit ALU and UART
-- Prepare for RTL Design and Chip Design internships
+### 3. Multiplexers
+- 2:1 MUX
+- 4:1 MUX
+- 8:1 MUX
+- 16:1 MUX
 
-## Simulation
+## What I Learned
 
-My current workflow:
+- Writing synthesizable Verilog RTL
+- Creating modules and connecting submodules
+- Understanding combinational logic
+- Designing arithmetic circuits
+- Developing testbenches for functional verification
+- Running simulations using Icarus Verilog
+- Generating VCD waveform files
+- Analyzing waveforms using GTKWave
+- Debugging RTL and simulation errors
+- Using Git and GitHub for project management
 
-1. Write Verilog design code.
-2. Create a testbench.
-3. Compile using Icarus Verilog.
-4. Run the simulation.
-5. Check the output against the expected truth table.
+## My Learning Approach
 
-## Future Plans
+Each project follows a practical design workflow:
 
-- Expand my combinational circuit projects
-- Learn sequential logic and finite state machines
-- Build a 4-bit ALU
-- Design and verify a UART module
+1. Understand the digital logic concept
+2. Develop the Verilog RTL design
+3. Write a testbench
+4. Compile and simulate using Icarus Verilog
+5. Verify outputs using GTKWave
+6. Document the design and results
+
+## Currently Learning
+
+- Carry Lookahead Adder Architecture
+- Adder Performance and Propagation Delay
+- Advanced Combinational Logic
+- Sequential Logic Design
+- RTL Design and Verification
+
+## Future Projects
+
+- 4-bit ALU
+- Binary Counter
+- Shift Registers
+- Finite State Machines (FSM)
+- UART RTL Design
+- More advanced digital VLSI projects
+
+## Career Goal
+
+My goal is to develop strong RTL Design and Digital VLSI skills, build industry-relevant projects, and prepare for RTL Design and Chip Design internships.
+
+## Connect With Me
+
+**GitHub:** [anas1516](https://github.com/anas1516)
 
 ---
 
-*This portfolio is a work in progress. I aim to document each project with RTL code, testbenches, and simulation results as I learn.*
+*Learning RTL Design one project at a time.*
+
+
+
