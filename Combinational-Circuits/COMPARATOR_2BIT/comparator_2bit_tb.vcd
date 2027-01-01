@@ -1,0 +1,103 @@
+$date
+	Fri Jan 01 15:09:55 2027
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module comparator_2bit_tb $end
+$var wire 1 ! LT $end
+$var wire 1 " GT $end
+$var wire 1 # EQ $end
+$var reg 2 $ A [1:0] $end
+$var reg 2 % B [1:0] $end
+$scope module uut $end
+$var wire 2 & A [1:0] $end
+$var wire 2 ' B [1:0] $end
+$var wire 1 ! LT $end
+$var wire 1 " GT $end
+$var wire 1 # EQ $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 '
+b0 &
+b0 %
+b0 $
+1#
+0"
+0!
+$end
+#10
+0#
+1!
+b1 %
+b1 '
+#20
+b10 %
+b10 '
+#30
+b11 %
+b11 '
+#40
+1#
+0!
+b1 %
+b1 '
+b1 $
+b1 &
+#50
+0#
+1!
+b10 %
+b10 '
+#60
+b11 %
+b11 '
+#70
+1"
+0!
+b0 %
+b0 '
+#80
+b10 $
+b10 &
+#90
+0"
+1#
+b10 %
+b10 '
+#100
+0#
+1!
+b11 %
+b11 '
+#110
+1"
+0!
+b1 %
+b1 '
+#120
+b0 %
+b0 '
+b11 $
+b11 &
+#130
+b1 %
+b1 '
+#140
+b10 %
+b10 '
+#150
+0"
+1#
+b11 %
+b11 '
+#160
