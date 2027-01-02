@@ -1,30 +1,30 @@
-# 4-bit Arithmetic Logic Unit (ALU) using Verilog
+# Advanced 4-bit Arithmetic Logic Unit (ALU) using Verilog
 
 ## 📌 Project Overview
 
-This project implements a 4-bit Arithmetic Logic Unit (ALU) using Verilog HDL.
+This project implements an advanced 4-bit Arithmetic Logic Unit (ALU) using Verilog HDL.
 
-An ALU is an important component of a CPU that performs arithmetic and logical operations on binary data.
-
-This ALU supports four operations selected using a 2-bit select input.
+The ALU performs six arithmetic and logical operations based on a 3-bit select input. It also provides a Carry output for addition.
 
 ## 🎯 Objectives
 
-- Understand the working of an ALU.
+- Design a 4-bit ALU using Verilog HDL.
 - Implement arithmetic and logical operations.
-- Learn Verilog `case` statements.
-- Design combinational logic using `always @(*)`.
-- Verify all four operations through simulation.
-- Analyze waveforms using GTKWave.
+- Understand Verilog `case` statements.
+- Learn combinational logic design using `always @(*)`.
+- Generate and verify simulation waveforms.
+- Understand carry generation in binary addition.
 
 ## ⚙️ ALU Operations
 
 | Select (S) | Operation | Description |
 |---|---|---|
-| 00 | Addition | A + B |
-| 01 | Subtraction | A - B |
-| 10 | AND | A & B |
-| 11 | OR | A \| B |
+| 000 | Addition | A + B |
+| 001 | Subtraction | A - B |
+| 010 | AND | A & B |
+| 011 | OR | A \| B |
+| 100 | XOR | A ^ B |
+| 101 | NOT | ~A |
 
 ## 🔌 Inputs and Outputs
 
@@ -32,19 +32,22 @@ This ALU supports four operations selected using a 2-bit select input.
 |---|---:|---|
 | A | 4-bit | First input |
 | B | 4-bit | Second input |
-| S | 2-bit | Operation selector |
+| S | 3-bit | Operation selector |
 | Y | 4-bit | Result |
+| Carry | 1-bit | Carry output for addition |
 
 ## 📊 Simulation Results
 
-| Operation | A | B | S | Expected Y |
-|---|---|---|---|---|
-| Addition | 0101 | 0011 | 00 | 1000 |
-| Subtraction | 0101 | 0011 | 01 | 0010 |
-| AND | 0101 | 0011 | 10 | 0001 |
-| OR | 0110 | 0010 | 11 | 0110 |
+| Operation | A | B | S | Y | Carry |
+|---|---|---|---|---|---|
+| Addition | 1111 | 0001 | 000 | 0000 | 1 |
+| Subtraction | 0101 | 0011 | 001 | 0010 | 0 |
+| AND | 0101 | 0011 | 010 | 0001 | 0 |
+| OR | 0110 | 0010 | 011 | 0111 | 0 |
+| XOR | 1100 | 1010 | 100 | 0110 | 0 |
+| NOT | 0101 | 0000 | 101 | 1010 | 0 |
 
-All four operations were successfully verified through simulation.
+All six operations were successfully verified through simulation.
 
 ## 🛠️ Tools Used
 
@@ -55,7 +58,7 @@ All four operations were successfully verified through simulation.
 
 ## 📂 Project Files
 
-- `alu_4bit.v` — RTL design
+- `alu_4bit.v` — Updated RTL design
 - `alu_4bit_tb.v` — Testbench
 - `alu_simulation.txt` — Simulation output
 - `alu_4bit_tb.vcd` — Waveform file
@@ -74,7 +77,7 @@ iverilog -o alu_sim alu_4bit.v alu_4bit_tb.v
 vvp alu_sim
 ```
 
-### Save output
+### Save simulation output
 
 ```bash
 vvp alu_sim > alu_simulation.txt
@@ -86,21 +89,29 @@ vvp alu_sim > alu_simulation.txt
 notepad alu_simulation.txt
 ```
 
+### Open waveform
+
+```bash
+gtkwave alu_4bit_tb.vcd
+```
+
 ## 📈 Waveform Analysis
 
-The generated VCD file can be opened in GTKWave to observe:
+The VCD file can be opened in GTKWave to observe:
 
 - Input A
 - Input B
 - Select signal S
 - Output Y
-- Result changes for different operations
+- Carry output
+- Changes in results for all six operations
 
 ## 📚 Concepts Learned
 
 - Arithmetic Logic Unit (ALU)
 - Binary addition and subtraction
-- Bitwise AND and OR
+- Carry generation
+- Bitwise AND, OR, XOR and NOT
 - Verilog `case` statement
 - `always @(*)` block
 - Combinational circuit design
@@ -109,11 +120,11 @@ The generated VCD file can be opened in GTKWave to observe:
 
 ## 🚀 Future Improvements
 
-- Add XOR operation.
-- Add NOT operation.
-- Implement a Carry output.
-- Design an 8-bit ALU.
-- Add comparison operations.
+- Add comparison operations (A > B, A = B, A < B).
+- Add shift operations.
+- Implement an 8-bit ALU.
+- Add overflow detection.
+- Design a more advanced ALU with additional control signals.
 
 ---
 
