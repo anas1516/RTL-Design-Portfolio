@@ -1,8 +1,0 @@
-VCD info: dumpfile alu_4bit_tb.vcd opened for output.
-Time=0 | A=1111 | B=0001 | S=000 | Y=0000 | Carry=1
-Time=10 | A=0101 | B=0011 | S=001 | Y=0010 | Carry=0
-Time=20 | A=0101 | B=0011 | S=010 | Y=0001 | Carry=0
-Time=30 | A=0110 | B=0010 | S=011 | Y=0110 | Carry=0
-Time=40 | A=1100 | B=1010 | S=100 | Y=0110 | Carry=0
-Time=50 | A=0101 | B=0000 | S=101 | Y=1010 | Carry=0
-alu_4bit_tb.v:42: $finish called at 60 (1s)
