@@ -46,6 +46,9 @@ My goal is to build a strong foundation in digital design and progress toward ad
 - 8:1 MUX
 - 16:1 MUX
 
+### 4. ALU
+- 4-bit ALU
+
 ## What I Learned
 
 - Writing synthesizable Verilog RTL
@@ -80,7 +83,6 @@ Each project follows a practical design workflow:
 
 ## Future Projects
 
-- 4-bit ALU
 - Binary Counter
 - Shift Registers
 - Finite State Machines (FSM)
